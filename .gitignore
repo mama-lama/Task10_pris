@@ -1,0 +1,13 @@
+/build/
+*.class
+.idea/
+.vscode/
+*.iml
+.DS_Store
+Thumbs.db
+/reports/
+*.vpp.bak*
+*.vpp.lck
+*.vpp-journal
+*.vpp-shm
+*.vpp-wal
